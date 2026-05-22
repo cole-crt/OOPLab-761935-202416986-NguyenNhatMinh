@@ -1,11 +1,14 @@
 package hust.soict.hedspi.aims.store;
 
-import hust.soict.hedspi.aims.disc.DigitalVideoDisc;
 import java.util.ArrayList;
 import hust.soict.hedspi.aims.media.Media;
 
 public class Store {
 	private ArrayList<Media> itemsInStore = new ArrayList<>();
+	
+	public ArrayList<Media> getItemsInStore() {
+        return itemsInStore;
+    }
 
 	public void addMedia(Media media) {
 	    itemsInStore.add(media);
