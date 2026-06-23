@@ -1,0 +1,6 @@
+Câu hỏi: What happens when you don’t update for them to catch?
+
+Trả lời:
+
+Nếu không cập nhật lớp Aims (hoặc bất kỳ chỗ nào gọi phương thức play()) để bắt ngoại lệ PlayerException, thì khi có lỗi xảy ra (ví dụ chiều dài DVD/CD <= 0 hoặc track không hợp lệ), ngoại lệ sẽ không được xử lý. Kết quả là chương trình sẽ bị gián đoạn: luồng đang chạy (JavaFX Application Thread) bị dừng đột ngột, ứng dụng có thể bị treo hoặc thoát ra ngoài ý muốn. Người dùng sẽ thấy một thông báo lỗi "raw" (stack trace) trên console, thay vì một hộp thoại thông báo thân thiện. Điều này làm trải nghiệm người dùng kém đi và chương trình không thể phục hồi sau lỗi.
+
