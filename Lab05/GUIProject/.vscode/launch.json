@@ -1,0 +1,12 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Painter",
+            "request": "launch",
+            "mainClass": "hust.soict.hedspi.javafx.Painter",
+            "vmArgs": "--module-path \"d:/Code Java/Javafx/javafx-sdk-17.0.19/lib\" --add-modules javafx.controls,javafx.fxml"
+        }
+    ]
+}
